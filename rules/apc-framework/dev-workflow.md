@@ -2,6 +2,8 @@
 
 本规则聚焦「本地如何跑起来 + 如何联调 + 如何快速定位常见问题」。更细的前后端规范见对应专题文档。
 
+**启动方式为硬约束（AI / Agent 本地联调）**：后端只用仓库根 `php -S 127.0.0.1:8001 -t public dev-server.php`，前端只用 `npm run dev -- --mode ai`；禁止用 `php artisan serve`（能启动但接口全 500）或裸 `npm run dev`（会读用户日常 `development` 配置）做联调。
+
 ## 前端（backend/）
 
 常用命令（以 `backend/package.json` 为准）：

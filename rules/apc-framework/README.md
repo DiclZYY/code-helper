@@ -21,7 +21,7 @@
 - [repo-structure.md](./repo-structure.md) — 仓库目录结构与边界（backend / api 严格分离）
 - [code-style.md](./code-style.md) — 编码规范（Git 分支 / 提交 / 接口约定 / 命名）
 - [security.md](./security.md) — 安全与敏感信息（`.env` 禁入库 / 日志脱敏 / 依赖供应链）
-- [dev-workflow.md](./dev-workflow.md) — 本地开发流程（启动 / 联调 / 常见问题定位 / **AI Agent 浏览器验证**）
+- [dev-workflow.md](./dev-workflow.md) — 本地开发流程（**启动硬约束** / 联调 / 常见问题定位 / **AI Agent 浏览器验证**）
 
 ### 物料模板（assets/）
 
